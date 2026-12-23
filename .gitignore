@@ -1,0 +1,21 @@
+# Secrets & local environment
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Unused offline notebook & credits dataset (excluded from Space repo & Docker)
+tmdb_5000_credits.csv
+movies.ipynb
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,13 @@
+venv
+.venv
+__pycache__
+*.py[cod]
+.env
+.streamlit/secrets.toml
+.git
+.gitignore
+.gitattributes
+*.ipynb
+tmdb_5000_credits.csv
+README.md
+.DS_Store
