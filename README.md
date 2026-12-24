@@ -1,5 +1,4 @@
 ---
-Live link:- https://asimshaikh0730-beep-cinepick-movie-recommender-app-l1cpbt.streamlit.app/
 title: CinePick Movie Recommender
 emoji: 🎬
 colorFrom: red
