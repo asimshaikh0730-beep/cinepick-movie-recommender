@@ -8,6 +8,8 @@ app_port: 7860
 ---
 
 # CinePick — Movie Recommender UI
+# Live link:-
+https://asimshaikh0730-beep-cinepick-movie-recommender-app-l1cpbt.streamlit.app
 
 A dark, cinematic **Streamlit** interface for the content-based TMDB 5000 Movie Recommender (`movies.pickle` + `simlarity.joblib`), built without altering the underlying recommendation logic or model artifacts.
 
